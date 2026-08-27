@@ -280,7 +280,7 @@ header {
 
 .hero-section > .me {
     color: #fff;
-    font-size: clamp(4rem, 5vw, 5rem);
+    font-size: 800;
     font-weight: 700;
     line-height: 2.0;
     margin-bottom: 10px;
@@ -298,9 +298,9 @@ header {
 }
 
 .hero-section .para1 {
-    margin-top: 30px;
+    margin-top: 12px;
     color: darkgray;
-    font-size: clamp(1.8rem, 4vw, 3.8rem);
+    font-size: 600;
     font-weight: 350;
     line-height: 1.1;
     margin-bottom: 15px;
@@ -309,7 +309,7 @@ header {
 .hero-section .para2 {
     margin-top: 7px;
     color: rgb(112, 110, 110);
-    font-size: clamp(1rem, 2vw, 1.6rem);
+    font-size: 400;
     font-weight: 450;
     line-height: 1.1;
     margin-bottom: 1px;
@@ -340,8 +340,8 @@ header {
 .hero-section > .hero-link {
     display: flex;
     justify-content: center;
-    gap: 35px;
-    margin-top: 40px;
+    gap: 16px;
+    margin-top: 20px;
     align-items: center;
     flex-wrap: wrap;
 }
