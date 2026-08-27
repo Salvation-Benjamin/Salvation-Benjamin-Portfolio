@@ -298,16 +298,16 @@ header {
 }
 
 .hero-section .para1 {
-    margin-top: 8px;
+    margin-top: 16px;
     color: darkgray;
     font-size: 1200;
     font-weight: 900;
     line-height: 1.1;
-    margin-bottom: 10px;
+    
 }
 
 .hero-section .para2 {
-    margin-top: 10px;
+    margin-top: 16px;
     color: rgb(112, 110, 110);
     font-size: 400;
     font-weight: 450;
@@ -341,7 +341,7 @@ header {
     display: flex;
     justify-content: center;
     gap: 16px;
-    margin-top: 20px;
+    margin-top: 40px;
     align-items: center;
     flex-wrap: wrap;
     margin-bottom: 10px;
