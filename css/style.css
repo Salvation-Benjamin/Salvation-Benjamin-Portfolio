@@ -283,8 +283,8 @@ header {
     font-size: 800;
     font-weight: 700;
     line-height: 2.0;
-    margin-bottom: 10px;
-    margin-top: 70px;
+    margin-bottom: 8px;
+    margin-top: 20px;
     transform: translateY(-5px);
     text-shadow: 0 0 15px var(--primary);
     background: transparent;
@@ -298,21 +298,21 @@ header {
 }
 
 .hero-section .para1 {
-    margin-top: 12px;
+    margin-top: 8px;
     color: darkgray;
-    font-size: 1000;
+    font-size: 1200;
     font-weight: 900;
     line-height: 1.1;
-    margin-bottom: 8px;
+    margin-bottom: 10px;
 }
 
 .hero-section .para2 {
-    margin-top: 7px;
+    margin-top: 10px;
     color: rgb(112, 110, 110);
     font-size: 400;
     font-weight: 450;
     line-height: 1.1;
-    margin-bottom: 1px;
+    margin-bottom: 20px;
 }
 
 .para1 .solutions {
@@ -344,6 +344,7 @@ header {
     margin-top: 20px;
     align-items: center;
     flex-wrap: wrap;
+    margin-bottom: 10px;
 }
 
 .hero-bg {
